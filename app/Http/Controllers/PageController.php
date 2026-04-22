@@ -109,7 +109,7 @@ class PageController extends Controller
                 'lat'   => -6.125787,
                 'lng'   => 106.729414,
                 'type'  => 'garage',
-                'image' => 'https://dotyumzonirqv.cloudfront.net/publish/wp-content/uploads/2023/01/0x0-Sales_07.jpg',
+                'image' => asset('assets/img/garage/garage-cengkareng.png'),
             ],
             [
                 'name'  => 'Otoproject Garage Bintaro',
@@ -118,7 +118,7 @@ class PageController extends Controller
                 'lat'   => -6.275063,
                 'lng'   => 106.703483,
                 'type'  => 'garage',
-                'image' => 'https://finance-commerce.com/files/2024/02/Just-Sold-Tesla-875x463.jpg',
+                'image' => asset('assets/img/garage/garage-bintaro.jpg'),
             ],
             [
                 'name'  => 'Otoproject Garage Cibubur',
@@ -127,7 +127,7 @@ class PageController extends Controller
                 'lat'   => -6.352302,
                 'lng'   => 106.963672,
                 'type'  => 'garage',
-                'image' => 'https://img2.beritasatu.com/cache/beritasatu/480x310-3/2023/11/1700929456-1200x720.webp',
+                'image' => asset('assets/img/garage/garage-cibubur.jpg'),
             ],
             [
                 'name'  => 'Otoproject Garage Bekasi',
@@ -136,7 +136,7 @@ class PageController extends Controller
                 'lat'   => -6.246481,
                 'lng'   => 106.957248,
                 'type'  => 'garage',
-                'image' => 'https://cloudfront-us-east-1.images.arcpublishing.com/crain/VNVIVWGQIZD3VAZH67TRUGZ45U.jpg',
+                'image' => asset('assets/img/garage/garage-bekasi.jpg'),
             ],
             [
                 'name'  => 'Otoproject Garage Bandung',
@@ -145,7 +145,7 @@ class PageController extends Controller
                 'lat'   => -6.949059,
                 'lng'   => 107.628111,
                 'type'  => 'garage',
-                'image' => 'https://images.wsj.net/im-11273839?width=700&height=466',
+                'image' => asset('assets/img/garage/garage-bandung.jpg'),
             ],
             [
                 'name'  => 'Otoproject Garage Surabaya',
@@ -154,7 +154,7 @@ class PageController extends Controller
                 'lat'   => -7.292402,
                 'lng'   => 112.724311,
                 'type'  => 'garage',
-                'image' => 'https://image.cnbcfm.com/api/v1/image/108120375-1742834320862-gettyimages-2206119824-l1052097_ah6co3jd.jpeg?v=1757326656&w=1920&h=1080',
+                'image' => asset('assets/img/garage/garage-surabaya.jpg'),
             ],
         ];
 

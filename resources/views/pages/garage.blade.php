@@ -75,12 +75,12 @@
         <div class="relative w-full aspect-[21/9] bg-neutral-100 rounded-lg overflow-hidden mb-16 shadow-sm">
             {{-- Base Image --}}
             <img id="serviceImageCurrent" 
-                 src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Charging-Start-Your-Day-Fully-Charged-Desktop-Global.jpg" 
+                 src="{{ asset('assets/img/otorack-1.png') }}" 
                  alt="Pemasangan Aksesoris" 
                  class="absolute inset-0 w-full h-full object-cover">
             {{-- Transition Overlay Image --}}
             <img id="serviceImageNext" 
-                 src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Charging-Start-Your-Day-Fully-Charged-Desktop-Global.jpg" 
+                 src="{{ asset('assets/img/otorack-1.png') }}" 
                  alt="Pemasangan Aksesoris" 
                  class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300">
         </div>
@@ -90,7 +90,7 @@
             
             {{-- Service 1 (Active by default) --}}
             <div class="service-selector cursor-pointer group is-active" 
-                 data-image="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Charging-Start-Your-Day-Fully-Charged-Desktop-Global.jpg">
+                 data-image="{{ asset('assets/img/otorack-1.png') }}">
                 <div class="h-[2px] w-full bg-neutral-800 mb-6 bar-indicator transition-colors"></div>
                 <h3 class="text-base font-semibold text-neutral-800 mb-3 tracking-tight">Otorack</h3>
                 <p class="text-sm text-neutral-800 leading-relaxed font-medium transition-colors">
@@ -186,7 +186,7 @@
 
         {{-- Main Feature Image --}}
         <div class="relative w-full aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden shadow-sm">
-            <img src="{{ asset('images/home-service.png') }}" 
+            <img src="{{ asset('assets/img/mobil-tauberes.jpg') }}" 
                  alt="Otoproject Home Service" 
                  class="w-full h-full object-cover">
         </div>

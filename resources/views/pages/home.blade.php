@@ -48,7 +48,7 @@
 
         {{-- Slide 2: Karpet Mobil --}}
         <div class="carousel-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0" data-index="1">
-            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Desktop-US-CA-MX.jpg"
+            <img src="{{ asset('assets/img/maxmat-banner.jpg') }}"
                  alt="Karpet Mobil Premium"
                  class="w-full h-full object-cover object-center"
                  loading="lazy">
@@ -71,21 +71,21 @@
 
         {{-- Slide 3: Aksesoris Eksterior & Interior --}}
         <div class="carousel-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0" data-index="2">
-            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Meet-Model-Y-Desktop.jpg"
+            <img src="{{ asset('assets/img/essential-1.jpg') }}"
                  alt="Aksesoris Eksterior & Interior"
                  class="w-full h-full object-cover object-center"
                  loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/65"></div>
-            <div class="absolute inset-0 flex flex-col items-center justify-end pb-28 px-6 text-center">
-                <p class="text-xl font-medium text-white mb-3">Exterior & Interior</p>
-                <h2 class="text-4xl md:text-5xl font-semibold text-white tracking-tight mb-6 leading-none">Aksesoris Eksterior & Interior</h2>
+            <div class="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-white/65"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-start pt-28 px-6 text-center">
+                <p class="text-xl font-medium text-neutral-900 mb-3">Exterior & Interior</p>
+                <h2 class="text-4xl md:text-5xl font-semibold text-neutral-900 tracking-tight mb-6 leading-none">Premium Car Accessories</h2>
                 <div class="grid grid-cols-2 max-md:grid-cols-1 gap-3 min-w-[465px]">
                     <a href="{{ route('products.detail', 'eksterior') }}"
-                       class="btn btn-white btn-md">
+                       class="btn btn-primary btn-md">
                         Eksterior
                     </a>
                     <a href="{{ route('products.detail', 'interior') }}"
-                       class="btn btn-ghost btn-md">
+                       class="btn btn-outline btn-md" style="border-color: #0A0A0A; color: #0A0A0A;">
                         Interior
                     </a>
                 </div>
@@ -261,7 +261,7 @@ document.addEventListener('DOMContentLoaded', function(){
             {{-- Card 3 --}}
             <div class="cat-card flex-none pr-5" style="width:85vw; max-width:800px;">
                 <div class="relative rounded-lg overflow-hidden group" style="aspect-ratio:16/9;">
-                    <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=1600&q=80" alt="Estetika" class="w-full h-full object-cover">
+                    <img src="https://moladin.com/wp-content/uploads/2026/01/spesifikasi-mitsubishi-destinator-2026.png" alt="Estetika" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
                     <div class="absolute bottom-0 left-0 p-8">
                         <p class="text-sm font-medium text-white/70 mb-1">Refined Style</p>
@@ -415,7 +415,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <div class="grid grid-cols-1 lg:grid-cols-2 max-w-7xl mx-auto px-6 lg:px-8 gap-6">
 
         {{-- Panel: Universal --}}
-        <div class="relative flex flex-col-reverse lg:flex-row group cursor-pointer overflow-hidden w-full bg-neutral-100 rounded-lg items-center">
+        <div class="relative flex flex-col-reverse lg:flex-row group overflow-hidden w-full bg-neutral-100 rounded-lg items-center">
             <div class="w-full p-8 flex flex-col justify-center text-center lg:text-left">
                 <h1 class="text-2xl lg:text-3xl font-bold tracking-tight text-neutral-900">Universal</h1>
                 <p class="font-medium text-base lg:text-lg text-neutral-600 tracking-tight leading-snug mt-2">
@@ -434,7 +434,7 @@ document.addEventListener('DOMContentLoaded', function(){
         </div>
 
         {{-- Panel: Custom Fit --}}
-        <div class="relative flex flex-col-reverse lg:flex-row group cursor-pointer overflow-hidden w-full bg-neutral-100 rounded-lg items-center">
+        <div class="relative flex flex-col-reverse lg:flex-row group overflow-hidden w-full bg-neutral-100 rounded-lg items-center">
             <div class="w-full p-8 flex flex-col justify-center text-center lg:text-left">
                 <h1 class="text-2xl lg:text-3xl font-bold tracking-tight text-neutral-900">Custom Fit</h1>
                 <p class="font-medium text-base lg:text-lg text-neutral-600 tracking-tight leading-snug mt-2">
@@ -459,7 +459,7 @@ document.addEventListener('DOMContentLoaded', function(){
 <section class="relative py-10 overflow-hidden">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
         <div class="rounded-lg overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1920&q=80"
+            <img src="https://otoproject.co.id/wp-content/uploads/2024/11/website-banner-brand.png"
                  alt="Feature"
                  class="w-full aspect-[16/7] object-cover"
                  loading="lazy">

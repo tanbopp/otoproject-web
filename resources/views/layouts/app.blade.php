@@ -206,5 +206,8 @@
 
     @yield('scripts')
     @stack('scripts')
+
+    {{-- Oto Bot Floating Chat --}}
+    @include('components.chat-bot')
 </body>
 </html>
